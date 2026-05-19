@@ -1,5 +1,13 @@
-### Getting Started
+### Why Promptly
 * [[Home]]
+* [[Why Promptly?|Why-Promptly]]
+* [[Key Concepts]]
+* [[Use Cases]]
+* [[Comparison]]
+* [[FAQ]]
+
+### Getting Started
+* [[Getting Started — For Teams|Getting-Started-Business]]
 * [[Platform Overview|User-Guide-Overview]]
 * [[Dashboard|User-Guide-Dashboard]]
 * [[Prompt Registry|User-Guide-Registry]]
