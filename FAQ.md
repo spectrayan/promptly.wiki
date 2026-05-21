@@ -81,7 +81,7 @@ Promptly uses real-time notifications (Server-Sent Events) to alert Reviewers an
 No. Promptly uses a **modular monolith** architecture powered by Spring Modulith. This provides the organizational benefits of microservices (clear module boundaries, independent domain models, event-driven communication) with the operational simplicity of a single deployable unit.
 
 ### Can I contribute to Promptly?
-Absolutely! Promptly welcomes contributions — bug reports, feature requests, documentation improvements, and code. See the **[[Contributing]]** guide for details.
+Absolutely! Promptly welcomes contributions — bug reports, feature requests, documentation improvements, and code. See the [Contributing](../operations/contributing.md) guide for details.
 
 ---
 

@@ -114,9 +114,9 @@ flowchart LR
 
 ## What's Next?
 
-- **[[Key Concepts]]** — Understand the building blocks of the platform.
-- **[[Use Cases]]** — See how teams in different industries use Promptly.
-- **[[Why Promptly?|Why-Promptly]]** — Share the value proposition with stakeholders.
-- **[[Platform Overview|User-Guide-Overview]]** — Dive deeper into the UI and features.
+- [Key Concepts](../about/key-concepts.md) — Understand the building blocks of the platform.
+- [Use Cases](../about/use-cases.md) — See how teams in different industries use Promptly.
+- [Why Promptly?](../about/why-promptly.md) — Share the value proposition with stakeholders.
+- [Platform Overview](platform-overview.md) — Dive deeper into the UI and features.
 
 > 💡 **Tip:** You don't need to be a developer to use Promptly. The platform is designed so that product managers, compliance teams, and business stakeholders can participate directly in AI governance.

@@ -130,7 +130,6 @@ graph TB
 |---------|---------|
 | **Dashboard** | Personalized greeting, project-aware stats, gradient icons |
 | **Prompt Management** | List, detail, full-page editor with AI assist, version diff viewer |
-
 | **Workflow UI** | Workflow list and detail pages |
 | **Scanner UI** | Scan results viewer |
 | **Search** | Semantic search page |
@@ -322,7 +321,7 @@ Configure via environment variables:
 
 ## Contributing
 
-We welcome contributions of all kinds — bug reports, feature requests, documentation improvements, and code. Please see our [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+We welcome contributions of all kinds — bug reports, feature requests, documentation improvements, and code. Please see our [Contributing guide](operations/contributing.md) for guidelines.
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -342,4 +341,4 @@ We welcome contributions of all kinds — bug reports, feature requests, documen
 
 ## License
 
-This project is licensed under the **Apache License 2.0** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **Apache License 2.0** — see the [LICENSE](https://github.com/spectrayan/promptly/blob/main/LICENSE) file for details.

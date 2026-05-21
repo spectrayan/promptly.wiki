@@ -20,15 +20,15 @@ All ADRs follow a consistent format:
 
 | # | Title | Status | Key Topic |
 |---|-------|--------|-----------|
-| [001](001-hybrid-state-management.md) | Hybrid State Management Architecture | Accepted | NgRx vs. Signals, Facade pattern |
-| [002](002-project-rbac-model.md) | Project Organization & RBAC | Accepted | Multi-tenant roles, approval workflow |
-| [003](003-hexagonal-naming-conventions.md) | Hexagonal Naming Conventions | Accepted | Package structure, DDD layers |
-| [004](004-spring-modulith-boundaries.md) | Spring Modulith — Module Boundaries | Accepted | Module dependency map, named interfaces |
-| [005](005-system-prompt-administration.md) | System Prompt Administration | Accepted | `__system__` project, seeder pattern |
-| [006](006-contract-first-api-design.md) | Contract-First API Design | Accepted | OpenAPI codegen, SDK generation |
-| [007](007-specification-pattern.md) | Specification Pattern for Business Rules | Accepted | Domain validation, rule composition |
-| [008](008-reactive-persistence.md) | Reactive Persistence with WebFlux & MongoDB | Accepted | Non-blocking I/O, document mapping |
-| [009](009-sse-notifications.md) | Real-Time Notifications via SSE | Accepted | Server-Sent Events, NgRx integration |
+| [001](adrs/001-hybrid-state.md) | Hybrid State Management Architecture | Accepted | NgRx vs. Signals, Facade pattern |
+| [002](adrs/002-project-rbac.md) | Project Organization & RBAC | Accepted | Multi-tenant roles, approval workflow |
+| [003](adrs/003-hexagonal-naming.md) | Hexagonal Naming Conventions | Accepted | Package structure, DDD layers |
+| [004](adrs/004-spring-modulith.md) | Spring Modulith — Module Boundaries | Accepted | Module dependency map, named interfaces |
+| [005](adrs/005-system-prompts.md) | System Prompt Administration | Accepted | `__system__` project, seeder pattern |
+| [006](adrs/006-contract-first.md) | Contract-First API Design | Accepted | OpenAPI codegen, SDK generation |
+| [007](adrs/007-specification.md) | Specification Pattern for Business Rules | Accepted | Domain validation, rule composition |
+| [008](adrs/008-reactive-persistence.md) | Reactive Persistence with WebFlux & MongoDB | Accepted | Non-blocking I/O, document mapping |
+| [009](adrs/009-sse-notifications.md) | Real-Time Notifications via SSE | Accepted | Server-Sent Events, NgRx integration |
 
 ## High-Level Architecture
 

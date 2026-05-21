@@ -14,7 +14,7 @@ Thank you for your interest in contributing to Promptly! This document provides 
 
 ## Code of Conduct
 
-This project adheres to the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to [support@spectrayan.com](mailto:support@spectrayan.com).
+This project adheres to the [Contributor Covenant Code of Conduct](https://github.com/spectrayan/promptly/blob/main/CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to [support@spectrayan.com](mailto:support@spectrayan.com).
 
 ## Getting Started
 
@@ -186,7 +186,7 @@ Use the [Feature Request template](https://github.com/spectrayan/promptly/issues
 
 - **General questions:** Open a [Discussion](https://github.com/spectrayan/promptly/discussions)
 - **Bug reports:** Open an [Issue](https://github.com/spectrayan/promptly/issues)
-- **Security vulnerabilities:** See [SECURITY.md](SECURITY.md)
+- **Security vulnerabilities:** See [Security Policy](security.md)
 - **Email:** [developer@spectrayan.com](mailto:developer@spectrayan.com)
 
 ---
